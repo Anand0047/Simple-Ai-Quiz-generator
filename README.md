@@ -62,7 +62,7 @@ The app takes a **user-provided topic**, sends it to an AI model, and returns st
                     │         BACKEND (API)         │
                     │   Node.js + Express Server     │
                     │   • Handles API routes         │
-                    │   • Calls OpenAI API           │
+                    │   • Calls Grok API           │
                     │   • Returns formatted quiz     │
                     └──────────────┬────────────────┘
                                    │
