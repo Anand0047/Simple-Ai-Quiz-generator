@@ -14,13 +14,6 @@ This project demonstrates the integration of **Grok API** with a **modern fronte
 - [System Flow](#system-flow)
 - [Tech Stack](#tech-stack)
 - [Project Structure](#project-structure)
-- [Installation](#installation)
-- [Configuration](#configuration)
-- [Usage](#usage)
-- [Example Prompt](#example-prompt)
-- [Future Enhancements](#future-enhancements)
-- [License](#license)
-- [Author](#author)
 
 ---
 
