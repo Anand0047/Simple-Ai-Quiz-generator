@@ -13,7 +13,6 @@ This project demonstrates the integration of **Grok API** with a **modern fronte
 - [Technical Architecture](#technical-architecture)
 - [System Flow](#system-flow)
 - [Tech Stack](#tech-stack)
-- [Project Structure](#project-structure)
 
 ---
 
@@ -93,27 +92,4 @@ The app takes a **user-provided topic**, sends it to an AI model, and returns st
 | **Styling**   | Tailwind CSS |
 | **Version Control** | Git + GitHub |
 
----
 
-## 📂 Project Structure
-
-Simple-Ai-Quiz-Generator/
-│
-├── frontend/
-│ ├── src/
-│ │ ├── components/
-│ │ ├── App.jsx
-│ │ ├── main.jsx
-│ ├── package.json
-│ └── vite.config.js
-│
-├── backend/
-│ ├── server.js / app.js
-│ ├── routes/
-│ │ └── quizRoutes.js
-│ ├── controllers/
-│ │ └── quizController.js
-│ ├── package.json
-│ ├── .env
-│
-└── README.md
